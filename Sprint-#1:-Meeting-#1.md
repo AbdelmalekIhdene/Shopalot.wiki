@@ -4,7 +4,7 @@
 - Subjects: languages, features & team workload
 - Project Name: Shopalot
 ---
-#### Languages/platforms
+#### Languages/Platforms
 - Frontend: ReactJS + MaterialUI, CSS (Hosted on Netlify) 
 - Backend: ExpressJS + Firebase
 ---
