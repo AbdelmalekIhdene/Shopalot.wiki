@@ -1,12 +1,11 @@
-# **Sprint 1 Meetings**
-## 15th of January, 2022
-Duration: 1 hour. 
-Subject: Language, feature list, team workload
+##### Date: 15th of January, 2022
+##### Duration: 1 hour
+##### Subjects: languages, features & team workload
  - Languages/platforms: 
-     - Front end: React JS + Material UI, CSS (Hosted on Netlify) 
-     - Back end: Express JS + Firebase
+     - Frontend: ReactJS + MaterialUI, CSS (Hosted on Netlify) 
+     - Backend: ExpressJS + Firebase
  - Feature list: 
-     - Search bar abilities (fuzzy search <auto-complete>)
+     - Search bar abilities (fuzzy search)
      - Search tools
      - User accounts
      - Sort-by options
@@ -22,26 +21,29 @@ Subject: Language, feature list, team workload
           - Vendors (w/ profile page + products)
           - Spell-checking
           - Custom vendor categories
- - Workload: 
-     - Back end
+ 
+- Workload: 
+     - Backend
           - Joseph
           - Jeff
           - Alp
           - Armita
-     - Front end
+     - Frontend
           - Malek
           - Alex
           - Imaan
           - Eve
+
      - Team A
           - Malek
           - Alex
           - Alp
           - Armita
+
      - Team B
           - Joseph
           - Jeff
           - Imaan
           - Eve
- - Name: Shop-a-lot
+ - Name: Shopalot
 
