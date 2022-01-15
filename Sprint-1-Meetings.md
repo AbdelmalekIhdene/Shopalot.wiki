@@ -1,5 +1,3 @@
-# **Sprint 1 Meetings**
-
 ## 15th of January, 2022
 ### Duration: 1 hour
 ### Subject: Language, feature list, team workload
