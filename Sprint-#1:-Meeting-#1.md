@@ -8,7 +8,7 @@
 - Frontend: ReactJS + MaterialUI, CSS (Hosted on Netlify) 
 - Backend: ExpressJS + Firebase
 ---
-#### Feature list
+#### Feature List
 - Search bar abilities (fuzzy search)
 - Search tools
 - User accounts
