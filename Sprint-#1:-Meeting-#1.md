@@ -1,14 +1,14 @@
-#### Basic Information:
+#### Basic Information
 - Date: 15th of January, 2022
 - Duration: 1 hour
 - Subjects: languages, features & team workload
 - Project Name: Shopalot
 ---
-#### Languages/platforms: 
+#### Languages/platforms
 - Frontend: ReactJS + MaterialUI, CSS (Hosted on Netlify) 
 - Backend: ExpressJS + Firebase
 ---
-#### Feature list: 
+#### Feature list
 - Search bar abilities (fuzzy search)
 - Search tools
 - User accounts
@@ -26,7 +26,7 @@
     - Spell-checking
     - Custom vendor categories
 ---
-#### Teams: 
+#### Teams
 - Backend
     - Joseph
     - Jeff
