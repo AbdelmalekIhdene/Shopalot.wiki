@@ -28,14 +28,14 @@
 ---
 #### Teams
 - Backend
-    - Joseph
+    - Ru
     - Jeff
     - Alp
     - Armita
 - Frontend
     - Malek
     - Alex
-    - Imaan
+    - Ayman
     - Eve
 - Team A
     - Malek
@@ -43,9 +43,9 @@
     - Alp
     - Armita
 - Team B
-    - Joseph
+    - Ru
     - Jeff
-    - Imaan
+    - Ayman
     - Eve
 
 
