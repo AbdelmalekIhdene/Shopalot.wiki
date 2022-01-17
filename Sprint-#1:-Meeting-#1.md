@@ -6,7 +6,7 @@
 ---
 #### Languages/Platforms
 - Frontend: ReactJS + MaterialUI, CSS (Hosted on Netlify) 
-- Backend: ExpressJS + Firebase
+- Backend: Firebase
 ---
 #### Feature List
 - Search bar abilities (fuzzy search)
@@ -27,16 +27,6 @@
     - Custom vendor categories
 ---
 #### Teams
-- Backend
-    - Ru
-    - Jeff
-    - Alp
-    - Armita
-- Frontend
-    - Malek
-    - Alex
-    - Ayman
-    - Eve
 - Team A
     - Malek
     - Alex
