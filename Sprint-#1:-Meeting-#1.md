@@ -1,6 +1,16 @@
 #### Basic Information
 - Date: 15th of January, 2022
-- Duration: 1 hour
+- Timestamp: 10:00 AM ~ 11:03AM
+- Duration: 1 hour 
+- Participants:
+Jeff Zhang 40166082
+Alexandra Zana 40131077
+Ali Alp Erdinc 40172910
+Eve Gagnon 40063888
+Ru (Joseph) Hong 40068183 
+Abdelmalek Ihdene 40080552
+Armita Zand 40158239
+Ayman Mansoor 40108719
 - Subjects: languages, features & team workload
 - Project Name: Shopalot
 ---
