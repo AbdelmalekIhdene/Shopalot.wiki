@@ -47,5 +47,8 @@ Ayman Mansoor 40108719
     - Jeff
     - Ayman
     - Eve
-
+---
+### Todo next week
+- Setup environments
+- Do sprint 1 grading tasks
 
