@@ -1,5 +1,5 @@
 #### Basic Information
-- Date: 22th of January, 2022
+- Date: 5th of February, 2022
 - Timestamp: 10:00 AM ~ 11:30AM
 - Duration: 1 hour 30 minutes
 - Participants:
