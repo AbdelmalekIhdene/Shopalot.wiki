@@ -11,28 +11,24 @@ Ru (Joseph) Hong 40068183,
 Abdelmalek Ihdene 40080552,
 Armita Zand 40158239,
 Ayman Mansoor 40108719
-- Subjects: Converting high level feature descriptions into user epics and user stories. 
+- Subjects: Converting high level feature (views) into user epics and user stories. 
 ---
-#### High-level User Stories
-- Implementation of Routing
-- Implementation of Shopping Flow
-- Implementation of Payment Flow
-- Implementation of Users
+#### Story 1:
+- As a vendor, I want to be able to add a product to sell to the website by entering its name, price, choosing the category it belongs to and setting the price
+ - Part of Item View 
 ---
-#### Implementation of Routing
-- Basic Routing Implementation ✓ [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/1)
-- Not Found View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/5)
-#### Implementation of Shopping Flow
-- Home View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/6)
-- Items View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/7)
-- Item View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/8)
-- MyOrders View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/11)
-- MyCart View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/12)
-#### Implementation of Payment Flow
-- Payment Data View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/13)
-- Checkout View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/14)
-- Order Submitted View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/15)
-#### Implementation of Users 
-- Basic Authentication Implementation ✓ [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/1)
-- Public Profile View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/10)
-- MyProfile View Implementation [[ISSUE]](https://github.com/AbdelmalekIhdene/shopalot/issues/9)
+#### Story 2:
+- As a user, I want to be able to search products by category, click on one product, select the quantity of the item I want to add to my cart, see what’s in the cart, and remove items I don’t want from my cart. 
+ - Part of Home View (Search bar)
+ - Part of Item View (add to my cart)
+ - Part of MyCart View (see and remove item from the cart)
+---
+#### Story 3:
+- As a user, I want to be able to checkout from the cart page and be able to pay using the information that was previously saved to my account. If I never entered my info before, I want my information to be saved for the next purchase.
+ - MyCart View (hit checkout)
+ - Payment page (pay, save info)
+---
+#### Story 4: 
+- As a user, I want to be able to see all my previous orders, and be able to cancel an order I no longer want to receive.
+ - MyProfile View -> MyOrders View
+---
