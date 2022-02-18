@@ -2,3 +2,4 @@
     - [Meeting #1](https://github.com/JeffZhang852/SOEN-341/wiki/Sprint-%231:-Meeting-%231)
     - [Meeting #2](https://github.com/AbdelmalekIhdene/shopalot/wiki/Sprint-%231:-Meeting-%232)
     - [Meeting #3](https://github.com/AbdelmalekIhdene/shopalot/wiki/Sprint-%231:-Meeting-%233)
+    - [Meeting #4](https://github.com/AbdelmalekIhdene/shopalot/wiki/Sprint-%231:-Meetings-%234)
