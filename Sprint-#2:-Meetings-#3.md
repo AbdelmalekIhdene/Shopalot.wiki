@@ -12,7 +12,7 @@ Abdelmalek Ihdene 40080552,
 Armita Zand 40158239,
 Ayman Mansoor 40108719
 - Subjects: Progress update on sprint 3 for each sub-team. 
-
+---
 - Jeff Zhang:
     - Almost finished 
 - Abdelmalek Ihdene: 
