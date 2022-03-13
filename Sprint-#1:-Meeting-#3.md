@@ -19,15 +19,15 @@ Ayman Mansoor 40108719
 ---
 #### Story 2:
 - As a user, I want to be able to search products by category, click on one product, select the quantity of the item I want to add to my cart, see what’s in the cart, and remove items I don’t want from my cart. 
- - Part of Home View (Search bar)
- - Part of Item View (add to my cart)
- - Part of MyCart View (see and remove item from the cart)
+    - Part of Home View (Search bar)
+    - Part of Item View (add to my cart)
+    - Part of MyCart View (see and remove item from the cart)
 ---
 #### Story 3:
 - As a user, I want to be able to checkout from the cart page and be able to pay using the information that was previously saved to my account. If I never entered my info before, I want my information to be saved for the next purchase.
- - MyCart View (hit checkout)
- - Payment page (pay, save info)
+    - MyCart View (hit checkout)
+    - Payment page (pay, save info)
 ---
 #### Story 4: 
 - As a user, I want to be able to see all my previous orders, and be able to cancel an order I no longer want to receive.
- - MyProfile View -> MyOrders View
+    - MyProfile View -> MyOrders View
