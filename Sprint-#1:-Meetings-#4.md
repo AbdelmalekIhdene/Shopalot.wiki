@@ -15,33 +15,33 @@ Ayman Mansoor 40108719
 ---
 #### Everyone: 
 - TODO
- - Breakdown user stories into smaller tasks
+    - Breakdown user stories into smaller tasks
 ---
 #### Eve and Armita
 - DONE
- - Layout
- - Routing
+    - Layout
+    - Routing
 - TODO 
- - Create database
- - Link to database 
- - Create components to fill grid
+    - Create database
+    - Link to database 
+    - Create components to fill grid
 ---
 #### Jeff
 - TODO
- - MyCart view implementation
+    - MyCart view implementation
 ---
 #### Ru and Alp
 - TODO
- - Public Profile implementation
- - MyPublic view implementation 
+    - Public Profile implementation
+    - MyPublic view implementation 
 ---
 #### Alexandra
 - DONE
- - Implemented nav bar
- - Implemented drop-down menu for nav bar
- - Search bar inside the nav bar
+    - Implemented nav bar
+    - Implemented drop-down menu for nav bar
+    - Search bar inside the nav bar
 - TODO
- - Implementing fuzzy search (or any search algorithm) 
+    - Implementing fuzzy search (or any search algorithm) 
 ---
 #### Ayman
 - TODO: MyOrders view implementation. 
