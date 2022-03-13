@@ -2,7 +2,8 @@
 - Date: 12th of March 2022
 - Timestamp: 10:00 AM ~ 11:00AM
 - Duration: 60 minutes
-- Participants: Jeff Zhang 40166082, 
+- Participants: 
+Jeff Zhang 40166082, 
 Alexandra Zana 40131077, 
 Ali Alp Erdinc 40172910, 
 Eve Gagnon 40063888, 
