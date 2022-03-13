@@ -23,14 +23,14 @@ Ayman Mansoor 40108719
             - Risk: 1, priority: 1
         - MyProfile page (for sprint 3)
             - Risk: 3, Priority: 3
- - Milestone/user story for sprint 4
+    - Milestone/user story for sprint 4
 - Finish 3 core feature
- - 1- browsing of the items (user log in, adding product on the seller side, browsing items by category and see product detail)
- - 2- add product to cart (add product to cart for each user, change number of products in cart (e.g., from 3 bag to chips to 4) remove product from cart)
- - 3- checking out (add payment method, check the subtotal, place an order on the user side and cancel order).
+    - 1- browsing of the items (user log in, adding product on the seller side, browsing items by category and see product detail)
+    - 2- add product to cart (add product to cart for each user, change number of products in cart (e.g., from 3 bag to chips to 4) remove product from cart)
+    - 3- checking out (add payment method, check the subtotal, place an order on the user side and cancel order).
 - TODO
- - Finish all core features
- - Merge all onto main branch 
- - Do acceptance testing 
- - Do block diagram
- - Create milestone for sprint 4
+    - Finish all core features
+    - Merge all onto main branch 
+    - Do acceptance testing 
+    - Do block diagram
+    - Create milestone for sprint 4
