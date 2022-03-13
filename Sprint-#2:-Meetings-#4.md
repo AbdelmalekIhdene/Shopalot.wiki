@@ -12,9 +12,9 @@ Armita Zand 40158239,
 Ayman Mansoor 40108719
 - Subjects: Requirements of Sprint 4
 ---
-- Acceptance testing for all teammates
-- Block diagram 
- - Assigned to Abdelmalek
+* Acceptance testing for all teammates
+* Block diagram 
+ * Assigned to Abdelmalek
 - Meeting sprint 3 requirements
  - Add an additional feature with risk and priority stat
   - About us page (for sprint 4)
