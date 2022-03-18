@@ -27,6 +27,15 @@ Ayman Mansoor 40108719
 - As a user, I want to be able to checkout from the cart page and be able to pay using the information that was previously saved to my account. If I never entered my info before, I want my information to be saved for the next purchase.
     - MyCart View (hit checkout)
     - Payment page (pay, save info)
+    - Payment confirmation page
+
+The acceptance test for user story #3:
+
+-	The user will checkout using saved information or entering new payment information
+-	The website will save customer's payment information in case of a first time purchase
+
+Result: The user gets informed once the checkout process has successfully been done
+
 ---
 #### Story 4: 
 - As a user, I want to be able to see all my previous orders, and be able to cancel an order I no longer want to receive.
