@@ -40,6 +40,7 @@ The acceptance test for user story #3:
 -	The website will save customer's payment information in case of a first time purchase
 
 Result: The user gets informed once the checkout process has successfully been done
+
 ---
 #### Story 4: 
 - As a user, I want to be able to see all my previous orders, and be able to cancel an order I no longer want to receive.
@@ -58,6 +59,7 @@ Result: user will be able to see their order history in the order history page
 3. If the user wishes to cancel an order, they can click the cancel button next to that specific order
 
 Result: the website will be able to delete that particular order from the data base 
+
 ---
 Acceptance testing:
 
@@ -90,6 +92,7 @@ d) The item should have the same stock and price as it was defined in creation
 Result: SUCCESS
 
 All tests are successful, story is completed.
+
 ---
 #### Bonus Story (Sprint 3)
 - As a user, I want to be able to view all my basic information, as well as all the item that I am selling in the case that I am a vendor. Furthermore, I want to be able to edit said basic information and have them saved and presented. 
