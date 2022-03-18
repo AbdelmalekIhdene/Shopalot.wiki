@@ -99,6 +99,7 @@ The acceptance test for user story #3 consist of the following:
     - Test criteria: Upon page open, the profile picture, username, user type, phone number, email, address, and user description shall all be displayed to the user. 
     - Test: User will open and inspect the page. 
     - Result: all aforementioned information was displayed. System is accepted. 
-- Test #2. Upon clicking the “Edit” button, the user shall be able to change all displayed information. Upon clicking the “save” button while on this view, all the changes the user made shall be saved. 
+- Test #2. 
+    - Test criteria: Upon clicking the “Edit” button, the user shall be able to change all displayed information. Upon clicking the “save” button while on this view, all the changes the user made shall be saved. 
     - Test: User will click on the “edit” button, try to edit the content of the text field, then click the “save” button. 
     - Result: upon clicking the “edit” button, all text fields turn into text boxes that the user can enter information into, allowing user to edit their basic information. After the user clicks the “save” button, all the information that they have entered are now information being presented on the website. System is accepted. 
