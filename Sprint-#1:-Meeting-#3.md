@@ -22,6 +22,25 @@ Ayman Mansoor 40108719
     - Part of Home View (Search bar)
     - Part of Item View (add to my cart)
     - Part of MyCart View (see and remove item from the cart)
+The acceptance test for cart view would consist of following:
+
+1. Dynamically read item with same user ID when user add them into the cart
+
+Result: By checking the UID of the item with user, listed item will be displayed automatically to the according user’s cart
+Capable to adding amount to individual item
+
+2. Result: the quantity of the item displayed in cart will be updated in database as well as on the cart
+Capable of remove item
+
+Result: by removing item, the item component will be removed from database
+
+3. Capable of connecting to the checkout page
+
+Result: the URL page to the next checkout page is valid
+
+4. Displaying various size of item image with identical format
+
+Result: All images will be forced to fix inside a 220 by 220 pixels image box
 ---
 #### Story 3:
 - As a user, I want to be able to checkout from the cart page and be able to pay using the information that was previously saved to my account. If I never entered my info before, I want my information to be saved for the next purchase.
