@@ -40,7 +40,6 @@ The acceptance test for user story #3:
 -	The website will save customer's payment information in case of a first time purchase
 
 Result: The user gets informed once the checkout process has successfully been done
-
 ---
 #### Story 4: 
 - As a user, I want to be able to see all my previous orders, and be able to cancel an order I no longer want to receive.
@@ -91,3 +90,15 @@ d) The item should have the same stock and price as it was defined in creation
 Result: SUCCESS
 
 All tests are successful, story is completed.
+---
+#### Bonus Story (Sprint 3)
+- As a user, I want to be able to view all my basic information, as well as all the item that I am selling in the case that I am a vendor. Furthermore, I want to be able to edit said basic information and have them saved and presented. 
+
+The acceptance test for user story #3 consist of the following: 
+Test #1. Test criteria: Upon page open, the profile picture, username, user type, phone number, email, address, and user description shall all be displayed to the user. 
+Test: User will open and inspect the page. 
+Result: all aforementioned information was displayed. System is accepted. 
+
+Test #2. Upon clicking the “Edit” button, the user shall be able to change all displayed information. Upon clicking the “save” button while on this view, all the changes the user made shall be saved. 
+Test: User will click on the “edit” button, try to edit the content of the text field, then click the “save” button. 
+Result: upon clicking the “edit” button, all text fields turn into text boxes that the user can enter information into, allowing user to edit their basic information. After the user clicks the “save” button, all the information that they have entered are now information being presented on the website. System is accepted. 
