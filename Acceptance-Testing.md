@@ -59,3 +59,20 @@ Result: user will be able to see their order history in the order history page
 3. If the user wishes to cancel an order, they can click the cancel button next to that specific order
 
 Result: the website will be able to delete that particular order from the data base 
+---
+Acceptance testing:
+Test #1: Creation of an item
+a) Create an item that includes filters, categories, a description, specifications, a condition and titles
+b) The website should re-direct you to the aforementioned item
+Result: SUCCESS
+Test #2: Uploading of an image
+a) Upload an image through the create item page
+b) Whenever the item is loaded, the image should also be loaded
+Result: SUCCESS
+Test #3: Filter combination specific item stocks and prices
+a) Create a category with multiple filters
+b) Specify the stock and price of each of the filters
+c) Go to the item's page of the item and select a filter
+d) The item should have the same stock and price as it was defined in creation
+Result: SUCCESS
+All tests are successful, story is completed.
