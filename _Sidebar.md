@@ -1,3 +1,4 @@
+- [Architecture Diagram](https://github.com/AbdelmalekIhdene/shopalot/wiki/Architecture-Diagram)
 - Sprint #1
     - [Meeting #1](https://github.com/JeffZhang852/SOEN-341/wiki/Sprint-%231:-Meeting-%231)
     - [Meeting #2](https://github.com/AbdelmalekIhdene/shopalot/wiki/Sprint-%231:-Meeting-%232)
