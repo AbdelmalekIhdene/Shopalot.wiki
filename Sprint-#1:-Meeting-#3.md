@@ -35,10 +35,13 @@ Ayman Mansoor 40108719
 The acceptance test for user story #4 consists of the following:
 
 1. The user logs in to their account by typing in their user email and password 
+
 Result: the website will search for the data base containing the information on orders associated with that user account
 
 2. The website will display the order history page 
+
 Result: user will be able to see their order history in the order history page
 
 3. If the user wishes to cancel an order, they can click the cancel button next to that specific order
+
  Result: the website will be able to delete that particular order from the data base 
