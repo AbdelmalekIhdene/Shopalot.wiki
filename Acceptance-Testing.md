@@ -26,6 +26,7 @@ Result: the URL page to the next checkout page is valid
 4. Displaying various size of item image with identical format
 
 Result: All images will be forced to fix inside a 220 by 220 pixels image box
+
 ---
 #### Story 3:
 - As a user, I want to be able to checkout from the cart page and be able to pay using the information that was previously saved to my account. If I never entered my info before, I want my information to be saved for the next purchase.
