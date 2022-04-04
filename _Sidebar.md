@@ -11,3 +11,4 @@
     - [Meeting #2](https://github.com/AbdelmalekIhdene/shopalot/wiki/Sprint-%232:-Meetings-%234)
 - Sprint #4
     - [Meeting #1](https://github.com/AbdelmalekIhdene/shopalot/wiki/Sprint-%234:-Meetings-1)
+    - [Meeting #2](https://github.com/AbdelmalekIhdene/shopalot/wiki/meeting-%232)
