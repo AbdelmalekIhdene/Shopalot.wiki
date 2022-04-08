@@ -1,6 +1,32 @@
 #### Story 1:
 - As a vendor, I want to be able to add a product to sell to the website by entering its name, price, choosing the category it belongs to and setting the price
  - Part of Item View 
+
+- Test #1.
+    - Test criteria: The user can modify item name, item condition, refund policy, order processing delays, description, name, value, and category of the item they would like to add. 
+    - Test: The user will try to type into the text box and modify the content. 
+    - Result: All aforementioned contents are modifiable. 
+
+- Test #2.
+    - Test criteria: the user can upload a new item picture by clicking the “choose image” button. 
+    - Test: The user will click the “choose image” button and attempt to upload a new image.
+    - Result: Upon clicking the “choose image”, a window pops up that allows them to select an image from their file system. When the user selects an image, the image will be uploaded to the website and will be used for the new item. 
+
+- Test #3. 
+    - Test criteria: The user can enter the name and value of the item, then add them to the item by clicking “Add Specification”. 
+    - Test: The user will enter name and value, and click “add specification”
+    - Result: Upon clicking “Add Specification”, the specification will be added to the item. This process can be repeated multiple times to add as many specifications as the user wishes. 
+
+- Test #4. 
+    - Test criteria: The user can click on “Add new category” to add a new category that does not exist in the selection. 
+    - Test: The user will attempt to add a category by clicking on the “Add new category” button. 
+    - Result: Upon clicking “Add category”, the user is presented with a window that allows them to type the category name and allows them to enable up to 2 filters. If a filter is enabled, the user is allowed to enter Filter name and option name. Enabling the second option allows the user to enter name and option for both filters. 
+
+- Test #5. 
+    - Test criteria: After any of the field is edited, a “create item” button will appear that allows the user to add the items.
+    - Test: The user will give the item a name and attempt to create the item using the “create item”
+    - Result: The item is created successfully and can be viewed form the home page. 
+
 ---
 #### Story 2:
 - As a user, I want to be able to search products by category, click on one product, select the quantity of the item I want to add to my cart, see what’s in the cart, and remove items I don’t want from my cart. 
