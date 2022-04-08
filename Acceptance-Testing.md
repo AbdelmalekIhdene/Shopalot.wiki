@@ -95,14 +95,23 @@ All tests are successful, story is completed.
 
 ---
 #### Bonus Story (Sprint 3)
-- As a user, I want to be able to view all my basic information, as well as all the item that I am selling in the case that I am a vendor. Furthermore, I want to be able to edit said basic information and have them saved and presented. 
+- As a user, I want to be able to view all my basic information, including my username, my email, my profile picture, whether I’m a vendor or a customer, my phone number, my address, and my user description. Furthermore, I want to be able to edit all aforementioned information besides my username and my email. 
+The acceptance test for user story #3 consist of the following:
 
-The acceptance test for user story #3 consist of the following: 
-- Test #1. 
-    - Test criteria: Upon page open, the profile picture, username, user type, phone number, email, address, and user description shall all be displayed to the user. 
-    - Test: User will open and inspect the page. 
-    - Result: all aforementioned information was displayed. System is accepted. 
-- Test #2. 
-    - Test criteria: Upon clicking the “Edit” button, the user shall be able to change all displayed information. Upon clicking the “save” button while on this view, all the changes the user made shall be saved. 
-    - Test: User will click on the “edit” button, try to edit the content of the text field, then click the “save” button. 
-    - Result: upon clicking the “edit” button, all text fields turn into text boxes that the user can enter information into, allowing user to edit their basic information. After the user clicks the “save” button, all the information that they have entered are now information being presented on the website. System is accepted. 
+- Test #1.
+    - Test criteria: Upon page open, the profile picture, username, user type (vendor or customer), phone number, email, address, and user description shall all be displayed to the user.
+    - Test: User will open and inspect the page.
+    - Result: All listed information is displayed. System is accepted. 
+- Test #2.
+    - Test criteria: Upon clicking the “Edit” button, the application will enter the edit mode. In edit mode, the user shall be able to change the user type by clicking an option, and to enter information into phone, address, and user description. 
+    - Test: User will click on the “edit” button, and try to edit the content 
+    - Result: upon clicking the “edit” button, all text fields turn into text boxes that the user can enter information into, allowing user to edit their basic information. 
+- Test #3.
+    - Test criteria: In edit mode, the user will have 2 additional buttons in place of the edit button: save and cancel. Upon clicking the “save” button, all information the user entered will be saved to the firebase, and the application will exit edit mode. Upon clicking the “cancel” button, the application will exit edit mode without saving any information. 
+    - Test: The user will enter the edit mode, modify some information, and click the “save” button. Then the user will enter the edit mode again, modify some information, and click the “cancel” button. 
+    - Result: Upon clicking the “save” button, user changes is saved. The saved information will persist even if the website is closed then re-opened. Upon clicking the “cancel” button, user changes is discarded and the displayed information is reverted to what it had before. 
+- Test #4. 
+    - Test criteria: In edit mode, the user can upload a new profile picture by clicking the “choose image” button beneath the profile picture. The new profile picture can be saved by clicking the “save” button and discarded by clicking the “cancel” button. 
+    - Test: The user will click the “choose image” button and attempt to upload a new image. 
+    - Result: Upon clicking the “choose image”, a window pops up that allows them to select an image from their file system. When the user selects an image, the image will be uploaded to the website. By clicking the “save” button, the profile picture is saved and will persist across browser re-open. By clicking the “cancel” button, the profile picture is reverted to the old one. 
+
