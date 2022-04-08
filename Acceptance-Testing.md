@@ -60,12 +60,27 @@ Result: All images will be forced to fix inside a 220 by 220 pixels image box
     - Payment page (pay, save info)
     - Payment confirmation page
 
-The acceptance test for user story #3:
+- Test #1
+    - Test criteria: Upon the page opening, loads and displays the user shipping and billing information if it is currently stored in the database, based on the user ID associated with the logged account. If the user currently logged in doesn’t have any information stored in the database, a blank form loads instead.
+    - Test: The page opens and see the page. 
+    - Result: The information is displayed to the user.
+- Test #2
+    - Test criteria: User can click on a box and add or modify their information, depending on whether the information was preloaded into the form or not.
+    - Test: The user clicks on a box and modifies their information.
+    - Result: The information is modified in the form, stored locally to allow the user to navigate through the form without losing their changes until they press “submit”.
+- Test #3
+    - Test criteria: User has two options to navigate through the form: previous and next. If they click on previous, it brings them to the previous step of the form. If they click on next, it brings them to the next step of the form.
+    - Test: The user clicks on a button.
+    - Result: User can navigate through the form at their will. Any input they entered in the text boxes is stored in the form.
+- Test #4
+    - Test criteria: User can submit their order by clicking on the “submit” form.
+    - Test: The user clicks on the submit button, which sends the information to the database.
+    - Results: The information is successfully sent to the database and the user is shown an order confirmation screen.
+- Test #5
+    - Test criteria: User can choose to navigate to their orders page, or return to the home page.
+    - Test:  The user will click on the of the two buttons.
+    - Results: The page they navigated to is successfully loaded.
 
--	The user will checkout using saved information or entering new payment information
--	The website will save customer's payment information in case of a first time purchase
-
-Result: The user gets informed once the checkout process has successfully been done
 
 ---
 #### Story 4: 
