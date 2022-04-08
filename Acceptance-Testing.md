@@ -114,4 +114,32 @@ The acceptance test for user story #3 consist of the following:
     - Test criteria: In edit mode, the user can upload a new profile picture by clicking the “choose image” button beneath the profile picture. The new profile picture can be saved by clicking the “save” button and discarded by clicking the “cancel” button. 
     - Test: The user will click the “choose image” button and attempt to upload a new image. 
     - Result: Upon clicking the “choose image”, a window pops up that allows them to select an image from their file system. When the user selects an image, the image will be uploaded to the website. By clicking the “save” button, the profile picture is saved and will persist across browser re-open. By clicking the “cancel” button, the profile picture is reverted to the old one. 
+---
+Acceptance testing:
+Add reviews to items story
+Test #1: Creation of a review
+a) Open an item
+b) Open the review dialog
+c) Fill the dialog
+d) Press on the confirmation button
+e) A new review should pop up
+Result: SUCCESS
+Test #2: Editing of review
+a) Press on the blue pen at the top-left of the card
+b) Change the values in the dialog
+c) Press on the confirmation button
+d) The card should be updated
+Result SUCCESS
+Test #3: Deleting a review
+a) Press on the red trash can at the top-left of the card
+b) The review should get deleted
+Test #4: 
+a) Change the select to "Highest Rating"
+b) The reviews should be updated to have highest rating at the top
+c) Change the select to "Lowest Rating
+d) The reviews should be updated to have lowest rating at the top
+e) Change the select to "Newest"
+f) The reviews should be updated to have newest at the top
+g) Change the select to "Oldest"
+h) The reviews should be updated to have lowest rating at the top
 
