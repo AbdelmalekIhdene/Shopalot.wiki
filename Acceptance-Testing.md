@@ -84,7 +84,8 @@ Result: All images will be forced to fix inside a 220 by 220 pixels image box
 
 ---
 #### Story 4: 
-- As a user, I want to be able to see all my previous orders, and be able to cancel an order I no longer want to receive.
+- As a user, I want to be able to see all my previous orders 
+
     - MyProfile View -> MyOrders View
 
 The acceptance test for user story #4 consists of the following:
