@@ -98,15 +98,6 @@ Result: the website will search for the data base containing the information on 
 
 Result: user will be able to see their order history in the order history page
 
-
----
-#### Story 5: 
-- As a user, I want to be able to cancel an order I no longer want to receive.
-
-1. A cancel button appears next to the order one wishes to cancel.
-
-Result : the website will be able to use a delete function once the cancel button is clicked
-
 3. If the user wishes to cancel an order, they can click the cancel button next to that specific order
 
 Result: the website will be able to delete that particular order from the data base 
